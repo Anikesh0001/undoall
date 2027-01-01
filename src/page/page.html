@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
+<title>Undoall</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232743d2'/%3E%3Cpath d='M12 8l-5 5 5 5M8 13h10a5.5 5.5 0 010 11h-5' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/page.css">
+</head>
+<body>
+<header>
+  <h1><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5L4 10l5 5M5 10h9a5 5 0 010 10h-4"/></svg>Undoall</h1>
+  <label class="pick"><span class="sr">Folder</span><select id="project"></select></label>
+  <div id="agents" class="agents"></div>
+</header>
+<p id="problem" class="problem" role="status" hidden></p>
+<main id="main">
+  <section id="timeline" aria-label="Timeline"><ol id="steps"></ol></section>
+  <section id="detail" aria-label="Step" tabindex="-1"></section>
+</main>
+<dialog id="ask" aria-labelledby="ask-title">
+  <form method="dialog">
+    <h2 id="ask-title"></h2><p id="ask-note"></p>
+    <ul id="ask-writes" class="list"></ul>
+    <div id="ask-stuck-box" hidden><h3 id="ask-stuck-title"></h3><ul id="ask-stuck" class="list"></ul><label id="ask-force-row" class="check"><input type="checkbox" id="ask-force"><span>Replace these too. My later edits in them are saved first.</span></label></div>
+    <div class="row"><button value="no" class="btn">Cancel</button><button value="yes" id="ask-yes" class="btn main"></button></div>
+  </form>
+</dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<noscript>This page needs JavaScript.</noscript>
+<script type="module" src="/page.js"></script>
+</body>
+</html>
