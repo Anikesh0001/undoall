@@ -3,10 +3,35 @@
   "version": "0.1.0",
   "description": "One undo button for Claude Code, Codex and any other coding agent. Works in any folder, with or without Git.",
   "type": "module",
-  "bin": { "undoall": "bin/undoall.mjs" },
-  "files": ["bin", "src", "README.md", "LICENSE"],
-  "engines": { "node": ">=20" },
-  "os": ["darwin", "linux"],
-  "scripts": { "test": "node --test test/*.test.mjs" },
-  "license": "MIT"
+  "bin": {
+    "undoall": "bin/undoall.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "os": [
+    "darwin",
+    "linux"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anikesh0001/undoall.git"
+  },
+  "keywords": [
+    "undo",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "snapshot"
+  ]
 }

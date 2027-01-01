@@ -11,13 +11,16 @@ Undoall saves your folder before each request and after each answer. Open the ti
 You need Node.js 20 or newer, on a Mac or Linux.
 
 ```sh
-node bin/undoall.mjs setup   # connect Claude Code and Codex
-node bin/undoall.mjs         # open the timeline
+npm install -g github:Anikesh0001/undoall
+undoall setup   # connect Claude Code and Codex
+undoall         # open the timeline
 ```
 
 Restart any agent that is already open. Codex asks you to approve new hooks: type `/hooks` and trust the Undoall ones. Until you do, Codex saves nothing.
 
-Two Claude Code accounts? Connect the second one with `setup --config <its settings folder>`.
+This is version 0.1, made on 1 January 2027. If something goes wrong, please [open an issue](https://github.com/Anikesh0001/undoall/issues).
+
+Two Claude Code accounts? Connect the second one with `undoall setup --config <its settings folder>`.
 
 For any other agent, run it through Undoall. The whole run is saved as one or more steps:
 
