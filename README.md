@@ -2,6 +2,10 @@
 
 **One undo button for your coding agents.**
 
+[![Watch the 39 second story](media/cover.jpg)](https://github.com/Anikesh0001/undoall/releases/download/v0.1.0/undoall.mp4)
+
+[Watch the 39 second story](https://github.com/Anikesh0001/undoall/releases/download/v0.1.0/undoall.mp4), with sound.
+
 You ask Claude Code or Codex for something. It changes eleven files and deletes three. You want it back the way it was.
 
 Undoall saves your folder before each request and after each answer. Open the timeline, pick the request, press undo. It also brings back files that were deleted or moved by a shell command, and it works in folders that don't use Git.

@@ -51,8 +51,9 @@ summary{cursor:pointer}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
 .files{list-style:none;padding:0;margin-top:26px;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
 .files>li+li{border-top:1px solid var(--line)}
-.f{display:flex;align-items:center;gap:10px;padding:7px 10px 7px 6px}
-.f .show{flex:1;min-width:0;display:flex;align-items:center;gap:10px;border:0;background:none;text-align:left;padding:6px;border-radius:7px;cursor:pointer}
+.f{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:7px 10px 7px 6px}
+.f>.btn{margin-left:auto}
+.f .show{flex:1 1 180px;min-width:0;display:flex;align-items:center;gap:10px;border:0;background:none;text-align:left;padding:6px;border-radius:7px;cursor:pointer}
 .f .show:hover{background:var(--hover)}
 .f .show::before{content:"";flex:none;width:7px;height:7px;border:solid var(--soft);border-width:0 2px 2px 0;transform:rotate(-45deg);margin:0 2px 0 4px;transition:transform .15s}
 .f .show[aria-expanded=true]::before{transform:rotate(45deg)}

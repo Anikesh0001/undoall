@@ -1,0 +1,8 @@
+your coding agent deletes the wrong files. ctrl+z does nothing.
+
+so i made Undoall: one undo button for Claude Code and Codex.
+
+it saves your folder before every request. pick one, press undo, files are back. no git needed.
+
+free and open source:
+github.com/Anikesh0001/undoall
